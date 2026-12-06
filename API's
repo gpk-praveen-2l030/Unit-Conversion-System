@@ -1,0 +1,42 @@
+# API Documentation
+
+## Project Name
+Unit Conversion System
+
+## API Description
+The Unit Conversion API is designed to convert measurements from one unit to another.
+
+## Conversion Endpoint
+POST /api/convert
+
+## Input Parameters
+- value: Numeric value to convert.
+- from_unit: Original measurement unit.
+- to_unit: Target measurement unit.
+
+## Supported Units
+- Kilometer (km)
+- Meter (m)
+- Centimeter (cm)
+
+## Example Request
+
+```json
+{
+  "value": 5,
+  "from_unit": "km",
+  "to_unit": "m"
+}
+```
+
+## Example Expected Response
+
+```json
+{
+  "result": 5000,
+  "status": "success"
+}
+```
+
+## Note
+This document describes a proposed API interface. An actual API endpoint must be implemented in a backend before it can be used.
