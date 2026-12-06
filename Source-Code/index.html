@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Unit Conversion System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Unit Conversion System</h1>
+
+        <label>Enter Value:</label>
+        <input type="number" id="value" placeholder="Enter value">
+
+        <label>From Unit:</label>
+        <select id="fromUnit">
+            <option value="km">Kilometer</option>
+            <option value="m">Meter</option>
+            <option value="cm">Centimeter</option>
+        </select>
+
+        <label>To Unit:</label>
+        <select id="toUnit">
+            <option value="km">Kilometer</option>
+            <option value="m">Meter</option>
+            <option value="cm">Centimeter</option>
+        </select>
+
+        <button onclick="convert()">Convert</button>
+
+        <h3 id="result">Result will appear here</h3>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
